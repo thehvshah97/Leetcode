@@ -4,7 +4,7 @@
     <option name="enabledOnReformat" value="true" />
     <option name="executionMode" value="BINARY" />
     <option name="pathToExecutable" value="$USER_HOME$/anaconda3/bin/black" />
-    <option name="sdkUUID" value="93ef0251-385c-4436-9787-ee6eb0a51865" />
+    <option name="sdkName" value="Python 3.11 (Leetcode)" />
   </component>
   <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.11 (Leetcode)" project-jdk-type="Python SDK" />
 </project>
