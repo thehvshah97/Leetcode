@@ -1,0 +1,23 @@
+"""Find Duplicate.
+
+Topic: Arrays
+Entries: FindDuplicate: findDuplicateNaive, findDuplicateDict
+"""
+
+from typing import List
+
+
+class FindDuplicate:
+    def findDuplicateNaive(self, nums: List[int]) -> int:
+        nums.sort()
+        for i in range(1, len(nums)):
+            if nums[i] == nums[i - 1]:
+                return nums[i]
+
+    def findDuplicateDict(self, nums: List[int]) -> int:
+        d = {}
+        for i in nums:
+            if i not in d:
+                d[i] = 1
+            else:
+                return i
